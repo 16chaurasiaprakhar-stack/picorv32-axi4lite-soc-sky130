@@ -160,7 +160,7 @@ module rom #(
                     11'd39: r_data_r <= 32'h61727561;
                     11'd40: r_data_r <= 32'h21616973;
                     11'd41: r_data_r <= 32'h0000000A;
-                    default: r_data_r <= 32'h00000013; // NOP
+                    default: r_data_r <= 32'h00000013; // NOP-
                 endcase
             end
             if (r_valid_r && s_axi_rready)
@@ -170,7 +170,7 @@ module rom #(
 
 `else
     // ----------------------------------------------------------------
-    // SIMULATION PATH: load from hex file via  $readmemh
+    // SIMULATION PATH: load from hex file via $readmemh
     // ----------------------------------------------------------------
     reg [31:0] mem [0:MEM_DEPTH-1];
     integer i;
