@@ -8,7 +8,7 @@
 // =============================================================================
 // rom.v – AXI-Lite Read-Only Memory (ROM)
 // =============================================================================
-// ASIC-clean version:
+// ASIC-clean version: 
 //   SYNTHESIS path : synthesizable case-statement ROM (generated from rom.hex)
 //   Simulation path: $readmemh for flexibility 
 //
@@ -209,4 +209,4 @@ module rom #(
     end
 `endif
 
-endmodule
+endmodule 
