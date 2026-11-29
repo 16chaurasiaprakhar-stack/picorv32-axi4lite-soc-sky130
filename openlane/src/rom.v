@@ -170,7 +170,7 @@ module rom #(
 
 `else
     // ----------------------------------------------------------------
-    // SIMULATION PATH: load from hex file via $readmemh
+    // SIMULATION PATH: load from hex file via  $readmemh
     // ----------------------------------------------------------------
     reg [31:0] mem [0:MEM_DEPTH-1];
     integer i;
