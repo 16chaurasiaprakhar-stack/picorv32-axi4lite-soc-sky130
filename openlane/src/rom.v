@@ -10,7 +10,7 @@
 // =============================================================================
 // ASIC-clean version:
 //   SYNTHESIS path : synthesizable case-statement ROM (generated from rom.hex)
-//   Simulation path: $readmemh for flexibility
+//   Simulation path: $readmemh for flexibility 
 //
 // All inline register initializers removed; reset drives all state registers.
 // =============================================================================
@@ -54,7 +54,7 @@ module rom #(
 
     // ============================================================
     // WRITE CHANNEL (ROM is read-only; accept & discard writes)
-    // All registers are reset-driven — no inline initializers.
+    // All registers are reset-driven — no inline initializers. 
     // ============================================================
     reg aw_pend;
     reg w_pend;
