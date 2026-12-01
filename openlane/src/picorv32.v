@@ -17,7 +17,7 @@
  *
  */
 
-/* verilator lint_off WIDTH */ 
+/* verilator lint_off WIDTH */
 /* verilator lint_off PINMISSING */
 /* verilator lint_off CASEOVERLAP */
 /* verilator lint_off CASEINCOMPLETE */
@@ -212,8 +212,8 @@ module picorv32 #(
 `endif
 
 	task empty_statement;
-		// This task is used by the `assert directive in non-formal mode to
-		// avoid empty statement (which are unsupported by plain Verilog syntax).
+		// This task is used by the `assert directive in non-formal mode to -
+		// -avoid empty statement (which are unsupported by plain Verilog syntax).
 		begin end
 	endtask
 
