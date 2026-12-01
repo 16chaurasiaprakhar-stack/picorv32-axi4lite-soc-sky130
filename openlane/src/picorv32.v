@@ -641,7 +641,7 @@ module picorv32 #(
 	end
 
 
-	// Instruction Decoder
+	// Instruction Decoder:
 
 	reg instr_lui, instr_auipc, instr_jal, instr_jalr;
 	reg instr_beq, instr_bne, instr_blt, instr_bge, instr_bltu, instr_bgeu;
