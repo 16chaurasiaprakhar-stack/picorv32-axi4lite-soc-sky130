@@ -2121,7 +2121,7 @@ module picorv32 #(
 			if (mem_valid && mem_instr)
 				assert (mem_wstrb == 0);
 
-			// cpu_state must be valid
+			// cpu_state must be valid 
 			ok = 0;
 			if (cpu_state == cpu_state_trap)   ok = 1;
 			if (cpu_state == cpu_state_fetch)  ok = 1;
