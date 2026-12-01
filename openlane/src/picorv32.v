@@ -252,7 +252,7 @@ module picorv32 #(
 	wire [31:0] dbg_reg_x31 = cpuregs[31];
 `endif
 
-	// Internal PCPI Cores
+	// Internal PCPI Cores 
 
 	wire        pcpi_mul_wr;
 	wire [31:0] pcpi_mul_rd;
