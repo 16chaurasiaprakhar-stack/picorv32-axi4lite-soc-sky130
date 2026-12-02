@@ -9,7 +9,7 @@ MODULE OVERVIEW
 ---------------
 Simple AXI-Lite interconnect: 1 master → 3 slaves (ROM, SRAM, UART).
 
-ASIC-clean version:
+ASIC-clean version: 
   - Removed all inline reg initializers (wr_sel_r, rd_sel_r, wr_active, rd_active)
   - Added explicit 32'h0 default to rdata/rresp muxes to ensure deterministic
     output when no slave is selected (prevents synthesis inferring latches)
