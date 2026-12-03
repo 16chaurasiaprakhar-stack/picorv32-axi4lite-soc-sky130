@@ -10,7 +10,7 @@ MODULE OVERVIEW
 This module is a simple **AXI address decoder** used inside a small SoC.
 
 In a System-on-Chip (SoC), the CPU communicates with memories and peripherals
-through a shared bus (in this project, an AXI-Lite style bus).
+through a shared bus (in this project, an AXI-Lite style bus). 
 
 Each device is assigned a **range of memory addresses**. When the CPU accesses
 an address, the interconnect must determine **which device should receive
