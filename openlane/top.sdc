@@ -22,3 +22,4 @@ set_output_delay -max -fall 4.0 [get_ports uart_tx] -clock clk
 set_load -pin_load 0.017 [get_ports uart_tx]
 set_max_transition 1.500 [current_design]
 set_false_path -from [get_ports reset]
+ 
