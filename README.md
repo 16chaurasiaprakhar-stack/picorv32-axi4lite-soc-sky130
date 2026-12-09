@@ -45,7 +45,7 @@ Embedded silicon systems require robust, clean microarchitectures that seamlessl
 
 ## System Architecture
 
-The SoC integrates a 32-bit RISC-V core (`PicoRV32`) acting as an AXI4-Lite master, communicating through a non-blocking AXI4-Lite interconnect crossbar with three slave modules: an 8 KB Boot ROM, a 64 KB scratchpad SRAM, and a full-duplex memory-mapped UART controller.
+The SoC integrates a 32-bit RISC-V core (`PicoRV32`) acting as an AXI4-Lite master, communicating through a non-blocking AXI4-Lite interconnect crossbar with three slave modules: an 8 KB Boot ROM, a 64 KB scratchpad SRAM, and a full-duplex memory-mapped UART controller. [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/16chaurasiaprakhar-stack/picorv32-axi4lite-soc-sky130?utm_source=readme&utm_medium=badge)
 
 ```
 +===================================================================================+
