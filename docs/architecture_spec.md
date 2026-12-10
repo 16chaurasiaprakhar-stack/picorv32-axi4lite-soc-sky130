@@ -59,7 +59,7 @@ The SoC implements all 5 independent AXI4-Lite channels:
 
 ---
 
-## 4. UART Peripheral Register Architecture (`0x1000_0000`)
+## 4. UART Peripheral Register Architecture (`0x1000_0000`) 
 
 ### 4.1 Data Register (`UART_DATA`: `0x1000_0000`)
 - **Write:** Bits `[7:0]` are transferred into the internal TX holding buffer. Supported by byte-lane strobes `wstrb[3:0]`.
