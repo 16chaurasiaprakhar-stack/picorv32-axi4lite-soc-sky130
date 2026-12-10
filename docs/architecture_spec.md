@@ -20,7 +20,7 @@ The PicoRV32-AXI-SoC is a 32-bit System-on-Chip (SoC) based on the RISC-V RV32I 
 
 ---
 
-## 3. Bus Protocol: AMBA AXI4-Lite
+## 3. Bus Protocol: AMBA AXI4-Lite 
 
 ### 3.1 Channel Signals
 The SoC implements all 5 independent AXI4-Lite channels:
