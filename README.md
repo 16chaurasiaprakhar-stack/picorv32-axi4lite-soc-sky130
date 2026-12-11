@@ -322,7 +322,7 @@ picorv32-axi-soc/
 - **The Issue:** Behavioral `$readmemh` memory initialization is ideal for fast cycle-accurate simulation in Icarus/Verilator, but standard cell ASIC flows without SRAM compilers require combinational standard cell gates or read-only macro blocks.
 - **The Solution:** Structured [`rtl/rom.v`](rtl/rom.v) with conditional synthesis defines (`SYNTHESIS`), falling back to an unrolled 2048-word `case` statement that synthesizes directly into a combinational cell ROM during OpenLane layout while retaining `$readmemh` for fast testbench turnaround.
 
----
+--- 
  
 ## License
 
